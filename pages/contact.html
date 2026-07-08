@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us | BISTA Group</title>
+<meta name="description" content="Contact BISTA Group — Building Materials, Import & Export, and Nirmana Realty divisions.">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <div class="topbar-left">
+      <span>📞 +91-XXXXX-XXXXX</span>
+      <span>📧 info@bistapvtltd.com</span>
+      <span>🕐 Mon–Sat: 9 AM – 7 PM</span>
+    </div>
+    <div class="topbar-right">
+      <a href="#">Facebook</a><a href="#">Instagram</a><a href="#">LinkedIn</a>
+    </div>
+  </div>
+</div>
+
+<nav class="main-nav">
+  <div class="container">
+    <a href="../index.html" class="logo">
+      <div class="logo-icon">B</div>
+      <div class="logo-text"><strong>BISTA GROUP</strong><span>bistapvtltd.com</span></div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="../index.html">Home</a></li>
+      <li class="dropdown">
+        <a href="building-materials.html">Building Materials ▾</a>
+        <ul class="dropdown-menu"><li><a href="building-materials.html"><span class="dd-icon">🏗️</span> All Materials</a></li></ul>
+      </li>
+      <li class="dropdown">
+        <a href="import-export.html">Import &amp; Export ▾</a>
+        <ul class="dropdown-menu"><li><a href="import-export.html"><span class="dd-icon">🌍</span> Overview</a></li></ul>
+      </li>
+      <li class="dropdown">
+        <a href="nirmana-realty.html">Nirmana Realty ▾</a>
+        <ul class="dropdown-menu"><li><a href="nirmana-realty.html#buy"><span class="dd-icon">🏢</span> Buy a Flat</a></li></ul>
+      </li>
+      <li><a href="about.html">About Us</a></li>
+      <li class="active"><a href="contact.html" class="nav-cta">Contact Us</a></li>
+    </ul>
+    <button class="mobile-toggle" onclick="toggleMobileMenu()"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<section class="page-hero">
+  <div class="container">
+    <div class="breadcrumb"><a href="../index.html">Home</a> › <span>Contact Us</span></div>
+    <h1>Get in Touch</h1>
+    <p>Whether it's materials, trade or real estate — our team is ready to help.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="contact-grid">
+      <div>
+        <div class="contact-info-card">
+          <h3>Contact Information</h3>
+          <div class="contact-item">
+            <div class="contact-item-icon">📞</div>
+            <div><h4>Phone</h4><p>+91-XXXXX-XXXXX<br>+91-XXXXX-XXXXX (WhatsApp)</p></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">📧</div>
+            <div><h4>Email by Division</h4><p>info@bistapvtltd.com (General)<br>export@bistapvtltd.com (Trade)<br>realty@bistapvtltd.com (Realty)</p></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">📍</div>
+            <div><h4>Head Office</h4><p>#XX, 2nd Cross, Industrial Layout,<br>Peenya Industrial Area,<br>Bengaluru – 560044, Karnataka</p></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">🕐</div>
+            <div><h4>Working Hours</h4><p>Monday – Saturday: 9:00 AM – 7:00 PM<br>Sunday: 10:00 AM – 4:00 PM</p></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">🏪</div>
+            <div><h4>Branch Offices</h4><p>Mysuru | Mangaluru | Hubli</p></div>
+          </div>
+        </div>
+        <div class="map-box">
+          <span>📍</span>
+          <strong>BISTA Group – Head Office</strong>
+          <p>Peenya Industrial Area, Bengaluru</p>
+          <p style="font-size:12px;color:#aaa;">[ Map integration available in production ]</p>
+        </div>
+      </div>
+
+      <div class="contact-form">
+        <h3>Send Us a Message</h3>
+        <form id="contactForm" onsubmit="event.preventDefault(); submitContactForm('contactForm');">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Your Name *</label>
+              <input type="text" name="name" placeholder="Eg: Rajesh Kumar">
+            </div>
+            <div class="form-group">
+              <label>Phone Number *</label>
+              <input type="tel" name="phone" placeholder="+91 XXXXX XXXXX">
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" name="email" placeholder="you@example.com">
+          </div>
+          <div class="form-group">
+            <label>Which Division?</label>
+            <select name="division">
+              <option value="">Select a division</option>
+              <option>Building Materials Supply</option>
+              <option>Import &amp; Export Trading</option>
+              <option>Nirmana Realty — Buy a Flat</option>
+              <option>Nirmana Realty — Sell a Flat</option>
+              <option>Nirmana Realty — Redevelopment</option>
+              <option>General Enquiry</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>City / Location</label>
+            <input type="text" name="city" placeholder="Eg: Bengaluru">
+          </div>
+          <div class="form-group">
+            <label>Your Message / Requirements</label>
+            <textarea name="message" placeholder="Tell us what you need..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Submit Enquiry →</button>
+          <p style="font-size:12px;color:var(--gray);margin-top:12px;text-align:center;">
+            We typically respond within 2 business hours during working days.
+          </p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="../index.html" class="footer-logo">
+          <div class="logo-icon">B</div>
+          <div class="logo-text"><strong>BISTA GROUP</strong><span>bistapvtltd.com</span></div>
+        </a>
+        <p>Three trusted divisions covering Building Materials, Import &amp; Export Trading, and Nirmana Realty.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="../index.html">Home</a><a href="about.html">About Us</a><a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Divisions</h4>
+        <a href="building-materials.html">Building Materials</a>
+        <a href="import-export.html">Import &amp; Export</a>
+        <a href="nirmana-realty.html">Nirmana Realty</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p>📞 +91-XXXXX-XXXXX</p>
+        <p>📧 info@bistapvtltd.com</p>
+        <p>📍 Bengaluru, Karnataka</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 <span class="brand">BISTA Group</span>. All rights reserved.</span>
+      <span>bistapvtltd.com</span>
+    </div>
+  </div>
+</footer>
+
+<div class="wa-float" title="Chat on WhatsApp">💬</div>
+<script src="../js/main.js"></script>
+</body>
+</html>

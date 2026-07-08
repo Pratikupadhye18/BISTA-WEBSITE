@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nirmana Realty | Buy, Sell &amp; Redevelopment | BISTA Group</title>
+<meta name="description" content="Nirmana Realty by BISTA Group — buy or sell flats, and building redevelopment services for societies.">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <div class="topbar-left">
+      <span>📞 +91-XXXXX-XXXXX</span>
+      <span>📧 realty@bistapvtltd.com</span>
+      <span>🕐 Mon–Sat: 9 AM – 7 PM</span>
+    </div>
+    <div class="topbar-right">
+      <a href="#">Facebook</a><a href="#">Instagram</a><a href="#">LinkedIn</a>
+    </div>
+  </div>
+</div>
+
+<nav class="main-nav">
+  <div class="container">
+    <a href="../index.html" class="logo">
+      <div class="logo-icon">B</div>
+      <div class="logo-text"><strong>BISTA GROUP</strong><span>bistapvtltd.com</span></div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="../index.html">Home</a></li>
+      <li class="dropdown">
+        <a href="building-materials.html">Building Materials ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="building-materials.html"><span class="dd-icon">🏗️</span> All Materials</a></li>
+        </ul>
+      </li>
+      <li class="dropdown">
+        <a href="import-export.html">Import &amp; Export ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="import-export.html"><span class="dd-icon">🌍</span> Overview</a></li>
+        </ul>
+      </li>
+      <li class="dropdown active">
+        <a href="nirmana-realty.html">Nirmana Realty ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="nirmana-realty.html#buy"><span class="dd-icon">🏢</span> Buy a Flat</a></li>
+          <li><a href="nirmana-realty.html#sell"><span class="dd-icon">💰</span> Sell a Flat</a></li>
+          <li><a href="nirmana-realty.html#redevelop"><span class="dd-icon">🏗️</span> Redevelopment</a></li>
+        </ul>
+      </li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html" class="nav-cta">Contact Us</a></li>
+    </ul>
+    <button class="mobile-toggle" onclick="toggleMobileMenu()"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<section class="page-hero">
+  <div class="container">
+    <div class="breadcrumb"><a href="../index.html">Home</a> › <span>Nirmana Realty</span></div>
+    <h1>Nirmana Realty</h1>
+    <p>"Nirmana" means construction &amp; creation — our realty division helps you buy, sell flats, and rebuild aging properties through professional redevelopment.</p>
+  </div>
+</section>
+
+<!-- SERVICE TABS OVERVIEW -->
+<section class="section">
+  <div class="container">
+    <div class="divisions-grid">
+      <div class="division-card" id="buy">
+        <div class="division-banner b1">🏢</div>
+        <div class="division-body">
+          <h3>Buy a Flat</h3>
+          <p>Browse verified flat listings across the city — ready-to-move and under-construction options for every budget.</p>
+          <ul class="division-list">
+            <li>Verified listings only</li>
+            <li>Site visit assistance</li>
+            <li>Loan &amp; paperwork support</li>
+          </ul>
+          <a href="#listings" class="division-link">Browse Listings →</a>
+        </div>
+      </div>
+      <div class="division-card" id="sell">
+        <div class="division-banner b2">💰</div>
+        <div class="division-body">
+          <h3>Sell Your Flat</h3>
+          <p>List your property with us and reach genuine, verified buyers quickly with our marketing &amp; negotiation support.</p>
+          <ul class="division-list">
+            <li>Free property valuation</li>
+            <li>Professional listing &amp; photos</li>
+            <li>End-to-end deal closure</li>
+          </ul>
+          <a href="contact.html" class="division-link">List Your Property →</a>
+        </div>
+      </div>
+      <div class="division-card" id="redevelop">
+        <div class="division-banner b3">🏗️</div>
+        <div class="division-body">
+          <h3>Building Redevelopment</h3>
+          <p>Helping housing societies and old building owners redevelop their property into modern, higher-value structures.</p>
+          <ul class="division-list">
+            <li>Feasibility &amp; structural audit</li>
+            <li>Society consent &amp; legal support</li>
+            <li>Construction &amp; handover</li>
+          </ul>
+          <a href="contact.html" class="division-link">Start Redevelopment →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROPERTY LISTINGS -->
+<section class="section alt" id="listings">
+  <div class="container">
+    <div class="section-head center">
+      <div class="section-label">Available Properties</div>
+      <h2 class="section-title">Flats for Sale</h2>
+      <p class="section-sub">A sample of current listings — full inventory shared on enquiry.</p>
+    </div>
+    <div class="category-tabs">
+      <div class="cat-tab active" onclick="filterByCategory('all', this, '.property-card')">All</div>
+      <div class="cat-tab" onclick="filterByCategory('sale', this, '.property-card')">For Sale</div>
+      <div class="cat-tab" onclick="filterByCategory('rent', this, '.property-card')">For Rent</div>
+      <div class="cat-tab" onclick="filterByCategory('redevelopment', this, '.property-card')">Redevelopment</div>
+    </div>
+    <div class="property-grid">
+
+      <div class="property-card" data-cat="sale">
+        <div class="property-thumb">🏢<span class="property-badge sale">For Sale</span></div>
+        <div class="property-body">
+          <h4>2 BHK Modern Apartment</h4>
+          <div class="property-loc">📍 Whitefield, Bengaluru</div>
+          <div class="property-specs">
+            <span>🛏️ 2 Bed</span><span>🛁 2 Bath</span><span>📐 1150 sqft</span>
+          </div>
+          <div class="property-price">₹68 Lakhs <small>/ all inclusive</small></div>
+        </div>
+      </div>
+
+      <div class="property-card" data-cat="sale">
+        <div class="property-thumb">🏠<span class="property-badge sale">For Sale</span></div>
+        <div class="property-body">
+          <h4>3 BHK Premium Villa</h4>
+          <div class="property-loc">📍 Sarjapur Road, Bengaluru</div>
+          <div class="property-specs">
+            <span>🛏️ 3 Bed</span><span>🛁 3 Bath</span><span>📐 1850 sqft</span>
+          </div>
+          <div class="property-price">₹1.45 Cr <small>/ negotiable</small></div>
+        </div>
+      </div>
+
+      <div class="property-card" data-cat="rent">
+        <div class="property-thumb">🏘️<span class="property-badge rent">For Rent</span></div>
+        <div class="property-body">
+          <h4>1 BHK Compact Flat</h4>
+          <div class="property-loc">📍 HSR Layout, Bengaluru</div>
+          <div class="property-specs">
+            <span>🛏️ 1 Bed</span><span>🛁 1 Bath</span><span>📐 650 sqft</span>
+          </div>
+          <div class="property-price">₹18,000 <small>/ month</small></div>
+        </div>
+      </div>
+
+      <div class="property-card" data-cat="sale">
+        <div class="property-thumb">🏢<span class="property-badge sale">For Sale</span></div>
+        <div class="property-body">
+          <h4>2 BHK Under Construction</h4>
+          <div class="property-loc">📍 Electronic City, Bengaluru</div>
+          <div class="property-specs">
+            <span>🛏️ 2 Bed</span><span>🛁 2 Bath</span><span>📐 1080 sqft</span>
+          </div>
+          <div class="property-price">₹52 Lakhs <small>/ booking open</small></div>
+        </div>
+      </div>
+
+      <div class="property-card" data-cat="redevelopment">
+        <div class="property-thumb">🏗️<span class="property-badge">Redevelopment</span></div>
+        <div class="property-body">
+          <h4>Old Society Redevelopment</h4>
+          <div class="property-loc">📍 Jayanagar, Bengaluru</div>
+          <div class="property-specs">
+            <span>🏢 24 Units</span><span>📐 G+4 Floors</span><span>🪪 Consent: 85%</span>
+          </div>
+          <div class="property-price">Project Ongoing <small>enquire for details</small></div>
+        </div>
+      </div>
+
+      <div class="property-card" data-cat="rent">
+        <div class="property-thumb">🏠<span class="property-badge rent">For Rent</span></div>
+        <div class="property-body">
+          <h4>3 BHK Family Apartment</h4>
+          <div class="property-loc">📍 Indiranagar, Bengaluru</div>
+          <div class="property-specs">
+            <span>🛏️ 3 Bed</span><span>🛁 2 Bath</span><span>📐 1500 sqft</span>
+          </div>
+          <div class="property-price">₹42,000 <small>/ month</small></div>
+        </div>
+      </div>
+
+    </div>
+    <div style="text-align:center; margin-top:40px;">
+      <a href="contact.html" class="btn btn-primary">Enquire About a Property</a>
+    </div>
+  </div>
+</section>
+
+<!-- REDEVELOPMENT PROCESS -->
+<section class="section">
+  <div class="container">
+    <div class="section-head center">
+      <div class="section-label">Redevelopment Journey</div>
+      <h2 class="section-title">How Building Redevelopment Works</h2>
+    </div>
+    <div class="process-steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <h4>Feasibility Study</h4>
+        <p>Structural audit and FSI/redevelopment potential assessment.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <h4>Society Consent</h4>
+        <p>Legal documentation and member consent process managed end-to-end.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <h4>Design &amp; Approval</h4>
+        <p>Architectural design and statutory approvals from local authorities.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">4</div>
+        <h4>Construction &amp; Handover</h4>
+        <p>New building constructed and handed over to existing &amp; new owners.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="cta-banner">
+  <div class="container">
+    <h2>Buying, Selling, or Redeveloping?</h2>
+    <p>Our realty team is ready to guide you through every step.</p>
+    <div class="cta-btns"><a href="contact.html" class="btn btn-gold">Talk to Nirmana Realty</a></div>
+  </div>
+</div>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="../index.html" class="footer-logo">
+          <div class="logo-icon">B</div>
+          <div class="logo-text"><strong>BISTA GROUP</strong><span>bistapvtltd.com</span></div>
+        </a>
+        <p>Three trusted divisions covering Building Materials, Import &amp; Export Trading, and Nirmana Realty.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="../index.html">Home</a><a href="about.html">About Us</a><a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Divisions</h4>
+        <a href="building-materials.html">Building Materials</a>
+        <a href="import-export.html">Import &amp; Export</a>
+        <a href="nirmana-realty.html">Nirmana Realty</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p>📞 +91-XXXXX-XXXXX</p>
+        <p>📧 realty@bistapvtltd.com</p>
+        <p>📍 Bengaluru, Karnataka</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 <span class="brand">BISTA Group</span>. All rights reserved.</span>
+      <span>bistapvtltd.com</span>
+    </div>
+  </div>
+</footer>
+
+<div class="wa-float" title="Chat on WhatsApp">💬</div>
+<script src="../js/main.js"></script>
+</body>
+</html>
